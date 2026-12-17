@@ -1,0 +1,27 @@
+{
+  "name": "sitepulse-geo-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI to audit any website for AI Search Readiness (llms.txt, 12 AI crawlers, JSON-LD, hydration risk, 60+ tech stack, security headers & DNS SPF/DMARC).",
+  "type": "module",
+  "bin": {
+    "sitepulse-geo": "./bin/sitepulse-geo.mjs"
+  },
+  "scripts": {
+    "start": "node ./bin/sitepulse-geo.mjs"
+  },
+  "keywords": [
+    "llms-txt",
+    "geo-seo",
+    "ai-search",
+    "robots-txt",
+    "seo-audit",
+    "tech-stack",
+    "cli",
+    "apify",
+    "mcp"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
